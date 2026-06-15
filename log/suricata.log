@@ -1,0 +1,18 @@
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: cpu: CPUs/cores online: 16
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: suricata: Setting engine mode to IDS mode by default
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: exception-policy: master exception-policy set to: auto
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: ioctl: enp6s0: MTU 1500
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: detect: 1 rule files processed. 20 rules successfully loaded, 0 rules failed, 0
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: detect: 20 signatures processed. 0 are IP-only rules, 20 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: runmodes: enp6s0: creating 16 threads
+[2062963 - Suricata-Main] 2026-06-15 22:02:23 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[2062963 - Suricata-Main] 2026-06-15 22:02:24 Notice: threads: Threads created -> W: 16 FM: 1 FR: 1   Engine started.
+[2062963 - Suricata-Main] 2026-06-15 22:02:56 Notice: suricata: Signal Received.  Stopping engine.
+[2062963 - Suricata-Main] 2026-06-15 22:02:57 Info: suricata: time elapsed 33.817s
+[2062963 - Suricata-Main] 2026-06-15 22:02:58 Info: counters: Alerts: 20
+[2062963 - Suricata-Main] 2026-06-15 22:02:58 Notice: device: enp6s0: packets: 3615, drops: 0 (0.00%), invalid chksum: 0
